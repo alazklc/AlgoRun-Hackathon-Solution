@@ -1,11 +1,11 @@
 
 # AlgoRun Hackathon Solution - 3rd Place 🥉
 
-This repository contains the source code for our team's 3rd place solution in the AlgoRun Hackathon.
+This repository contains the source code for our 3rd place solution in the AlgoRun Hackathon.
 
 ## Project Overview
 
-The goal of this project was to predict weekly sales quantities for various products across different sales channels for the **AlgoRun Hackathon**. Our team's solution utilizes a robust feature engineering pipeline and an ensemble of machine learning models to accurately forecast future demand.
+The goal of this project was to predict weekly sales quantities for various products across different sales channels for the **AlgoRun Hackathon**. Our solution utilizes a robust feature engineering pipeline and an ensemble of machine learning models to accurately forecast future demand.
 
 ## Methodology
 
@@ -14,7 +14,7 @@ The goal of this project was to predict weekly sales quantities for various prod
 - **Optimization**: Converting data types to reduce memory usage (e.g., `float64` to `float32`).
 
 ### 2. Feature Engineering (`feature_engineering.py`)
-Our team implemented a comprehensive set of features to capture temporal dependencies and price sensitivities:
+We implemented a comprehensive set of features to capture temporal dependencies and price sensitivities:
 - **Lag Features**: Historical sales data shifted by various weeks (8, 9, 10, 11, 12, etc.) to capture trends.
 - **Rolling Statistics**: Rolling mean and standard deviation of sales over different windows (4, 8, 12 weeks).
 - **Price Features**:
