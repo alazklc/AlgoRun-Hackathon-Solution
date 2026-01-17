@@ -1,20 +1,20 @@
 
-# Algorun Competition Solution - 3rd Place 🥉
+# AlgoRun Hackathon Solution - 3rd Place 🥉
 
-This repository contains the source code for our 3rd place solution in the Algorun sales forecasting competition.
+This repository contains the source code for our team's 3rd place solution in the AlgoRun Hackathon.
 
-## 🚀 Project Overview
+## Project Overview
 
-The goal of this project was to predict weekly sales quantities for various products across different sales channels. Our solution utilizes a robust feature engineering pipeline and an ensemble of machine learning models to accurately forecast future demand.
+The goal of this project was to predict weekly sales quantities for various products across different sales channels for the **AlgoRun Hackathon**. Our team's solution utilizes a robust feature engineering pipeline and an ensemble of machine learning models to accurately forecast future demand.
 
-## 🧠 Methodology
+## Methodology
 
 ### 1. Data Preprocessing (`preprocess.py`)
 - **Data Cleaning**: Handling missing values, standardizing date formats, and merging external datasets (price, promotion, product hierarchy).
 - **Optimization**: Converting data types to reduce memory usage (e.g., `float64` to `float32`).
 
 ### 2. Feature Engineering (`feature_engineering.py`)
-We implemented a comprehensive set of features to capture temporal dependencies and price sensitivities:
+Our team implemented a comprehensive set of features to capture temporal dependencies and price sensitivities:
 - **Lag Features**: Historical sales data shifted by various weeks (8, 9, 10, 11, 12, etc.) to capture trends.
 - **Rolling Statistics**: Rolling mean and standard deviation of sales over different windows (4, 8, 12 weeks).
 - **Price Features**:
@@ -31,7 +31,7 @@ Our final solution leverages an ensemble approach:
 - **Target Transformation**: `log1p` transformation was applied to the target variable (`sales_quantity_sum`) to optimize for the RMSLE metric.
 - **Recursive Prediction**: For long-horizon forecasting, we employed a recursive strategy where predictions for earlier weeks are used as inputs (lags) for subsequent weeks.
 
-## 📂 File Structure
+## File Structure
 
 - `preprocess.py`: Initial data loading and cleaning.
 - `feature_engineering.py`: Creation of lag, rolling, and interaction features.
@@ -39,7 +39,7 @@ Our final solution leverages an ensemble approach:
 - `train_ensemble.py`: Alternative training script with recursive forecasting.
 - `validate_model.py`: Script for local validation and hyperparameter tuning.
 
-## 🛠️ How to Run
+## How to Run
 
 1.  **Install Dependencies**:
     ```bash
@@ -61,6 +61,6 @@ Our final solution leverages an ensemble approach:
     python train_model.py
     ```
 
-## 🏆 Results
+## Results
 
 Our team secured **3rd place** in the competition, demonstrating the effectiveness of our feature engineering and ensemble modeling approach.
